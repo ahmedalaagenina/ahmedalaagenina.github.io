@@ -28,7 +28,10 @@ jobs:
         run: dart run tool/generate_seo.dart
 
       - name: Analyze
-        run: flutter analyze
+        # Infos do not block a deploy: Flutter 3.47+ reports every
+        # package:flutter/material.dart import as deprecated (an info) until
+        # the app moves to package:material_ui. Warnings and errors still fail.
+        run: flutter analyze --no-fatal-infos
 
       - name: Build Web Application (WASM + JS fallback)
         run: flutter build web --release --wasm --base-href "/"
