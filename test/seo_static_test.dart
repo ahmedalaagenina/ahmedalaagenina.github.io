@@ -124,6 +124,20 @@ void main() {
     });
   });
 
+  test('meta descriptions fit what search engines accept (25–160)', () {
+    final index = File(indexPath).readAsStringSync();
+    for (final page in [index, renderLinksPage(index)]) {
+      final description = RegExp(
+        '<meta name="description" content="([^"]*)">',
+      ).firstMatch(page)!.group(1)!;
+      expect(
+        description.length,
+        inInclusiveRange(25, 160),
+        reason: description,
+      );
+    }
+  });
+
   test('every sitemap URL is a file the build will serve', () {
     final site = Portfolio.identity.siteUrl;
     final locs = RegExp(r'<loc>(.*?)</loc>')
