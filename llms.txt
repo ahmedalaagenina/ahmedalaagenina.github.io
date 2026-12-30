@@ -1,0 +1,161 @@
+# Ahmed Alaa: Senior Mobile Engineer (Flutter | Android)
+
+> Senior Mobile Engineer with ~6 years of experience and 20+ production apps shipped across logistics, healthcare, education, e-commerce and government. Expert in Flutter, Android and Clean Architecture, with deep experience in offline-first systems, real-time maps, secure payment flows and multi-role platforms. Leads technical decisions from concept to App Store / Google Play release, and authors open-source packages on pub.dev.
+
+- Full name: Ahmed Alaaeldin Atia
+- Location: Saudi Arabia
+- Email: ahmedalaagenina@gmail.com
+- Portfolio: https://ahmedalaagenina.github.io/
+- LinkedIn: https://www.linkedin.com/in/ahmedalaagenina
+- GitHub: https://github.com/AhmedAlaaGenina
+- CV (PDF): https://ahmedalaagenina.github.io/assets/Ahmed-Alaa-Senior-Mobile-Engineer-CV.pdf
+
+## Experience
+
+### Senior Mobile Engineer, iDara.NET
+
+Feb 2026 – Present · Saudi Arabia · Full-Time
+
+**iDara Sign (E-Signature Platform)**
+[iOS](https://apps.apple.com/us/app/idara-sign/id6759380839) · [Android](https://play.google.com/store/apps/details?id=net.idara.sign) · [Web](https://sign.idara.sa/) · [Admin](https://sign.idara.sa/admin/)
+
+- Leading architecture and development of a multi-role document workflow system spanning mobile (iOS/Android) and Flutter Web, using Clean Architecture, BLoC, GoRouter, and GetIt.
+- Engineered an offline-first caching architecture (Dio interceptor + Hive) with read/write request splitting and optimistic local execution, serving reads cache-first to cut redundant network calls.
+- Designed a cross-app duplicate-request prevention system (custom interceptor + BLoC-level guard) across 2 apps, eliminating duplicate-submission incidents caused by repeated taps and network retries.
+- Built a continuous PDF signing experience (pdfrx) with draggable signature-field placement across multi-page documents, resolving coordinate-accuracy, overlay-lifecycle, and cross-page gesture-crash issues, eliminating the crashes reported in the signing flow.
+- Designed deep linking and App/Web fallback strategies for seamless cross-platform sign-in and document-signing journeys.
+- Owned the release lifecycle for iDara Sign end-to-end — from code review through App Store and Google Play submission, managing privacy labels, OTP review requirements, and deep-link configuration — shipping both platforms through multiple review cycles.
+
+**iDara Tracking (Real-Time Fleet Tracking Platform)**
+[iOS](https://apps.apple.com/app/id1632179914) · [Android](https://play.google.com/store/apps/details?id=com.idaratrackingclient.android)
+
+- Rebuilt the legacy native Android fleet-tracking app in Flutter as sole developer (Clean Architecture, BLoC, GetIt/Injectable), integrating a third-party GPSWOX backend with no staging environment and no server-side control; shipped v2.0 to both stores.
+- Engineered a real-time fleet map scaling to 2,000+ vehicles per fleet using client-side marker clustering, cached marker bitmaps, animated marker interpolation between polls, and adaptive frame throttling to keep the UI smooth.
+- Built per-vehicle history playback with route segments, trip summaries, and date-range filtering, plus live events, push notifications, and fleet search/filtering.
+- Designed per-endpoint caching and retry policies (Dio + Hive), enforcing at-most-once delivery for safety-critical vehicle commands (e.g. remote engine cut-off) so a delayed retry can never override a newer command.
+
+**iDara Trip (Trip Management Platform)**
+[iOS](https://apps.apple.com/us/app/idara-trip/id6760389320) · [Android](https://play.google.com/store/apps/details?id=net.idara.trip)
+
+- Architected a multi-role trip management system using modular MVVM and Provider, establishing scalable engineering standards for vehicle workflows.
+- Engineered mission-critical features including session persistence, auto-recovery flows, and role-based navigation for cross-platform reliability.
+
+### Software Engineer, Cyshield
+
+Jan 2025 – Feb 2026 · Egypt · Full-Time
+
+**HR App Management Platform**
+[Android](https://play.google.com/store/apps/details?id=com.cyapps.hr_app)
+
+- Architected a modular HR platform supporting ticketing, RFC, reservations, attendance, and additional workflow modules.
+- Led migration of ~80% of legacy modules to Clean Architecture, separating data, domain, and presentation layers for testability and maintainability.
+- Conducted code reviews, ensuring architectural consistency across the mobile team.
+
+### Software Engineer, Aramex International
+
+Oct 2022 – Jan 2025 · Egypt · Full-Time
+
+**Aramex Champion App (Courier Operations)**
+[iOS](https://apps.apple.com/us/app/delivery-champions/id6502755328)
+
+**Aramex Freight App (Truck Management)**
+[iOS](https://apps.apple.com/us/app/aramex-freight-app/id6479978455) · [Android](https://play.google.com/store/apps/details?id=com.aramex.truckqueuingapp)
+
+- Architected an offline-first synchronization engine with a persistent action queue and automatic sync on reconnect, letting couriers keep working in zero-connectivity zones without losing data.
+- Bridged native Driver SDKs (Kotlin/Swift) into Flutter via Platform Channels, enabling advanced telematics and real-time mapping for 10K+ daily activities.
+- Optimized location polling and background sync logic to reduce battery drain during long courier shifts.
+- Engineered secure multi-payment workflows and real-time notification systems, streamlining high-concurrency courier and freight management operations.
+
+### Software Engineering Team Lead, Sanad Rewards
+
+Dec 2022 – Present · Egypt (Remote) · Part-Time
+
+**Sanad Rewards (Gamified Health & Rewards Platform)**
+[iOS](https://apps.apple.com/eg/app/sanad-rewards/id6448073834) · [Android](https://play.google.com/store/apps/details?id=com.ubd.sanad)
+
+- Leading a cross-functional team (Mobile, Backend, UI/UX), driving sprint execution.
+- Architected HealthKit / Google Health Connect integrations with sensors and rewards logic.
+- Mentoring engineers and aligning the technical roadmap with business strategy.
+
+**Sanad Business (Corporate Wellness Platform)**
+[iOS](https://apps.apple.com/app/id6805096924) · [Android](https://play.google.com/store/apps/details?id=com.sanadrewards.business)
+
+- Contributed to a ground-up Flutter rewrite of the Sanad Rewards employee app with behavioral parity to the live app, delivering the challenge-teams feature, HealthKit integration, and push-notification and flavor fixes.
+- Owned release engineering: Android signing, build flavors, deep-link configuration, and Shorebird code push for over-the-air updates.
+
+**Pulse (Health Coaching & Programs App)**
+[iOS](https://apps.apple.com/app/id6767938059) · [Android](https://play.google.com/store/apps/details?id=com.sanadrewards.sanad.pulse)
+
+- Established the app foundation (Clean Architecture, BLoC, GoRouter navigation shell) for Home, Profile, Program, and Inbox, and built the Program feature end-to-end plus FCM push notifications.
+
+### Senior Software Engineer, Alrazi
+
+Sep 2023 – Jan 2026 · Jordan (Remote) · Part-Time
+
+**Stylee (Fashion E-commerce Marketplace)**
+[iOS](https://apps.apple.com/eg/app/stylee-rent-buy-and-earn/id6499165037) · [Android](https://play.google.com/store/apps/details?id=com.yousef.stylee) · [Web](https://fashion-ae0a0.web.app/)
+
+- Built buying, renting, and listing features with secure payment integration.
+
+**Alrazi Education Platform**
+[iOS](https://apps.apple.com/eg/app/alrazi-%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A/id6445819822) · [Android](https://play.google.com/store/apps/details?id=com.yousef.sciophile) · [Web](https://alrazi-academy.com/)
+
+- Integrated a ChatGPT assistant, video streaming, TTS, and assessment systems.
+- Built the complete backend using Firebase and Cloud Functions.
+
+### Flutter Developer, One Solution
+
+Jan 2021 – Jun 2023 · Egypt · Full-Time Jan 2021 – Sep 2022; Part-Time Oct 2022 – Jun 2023
+
+**Macro**
+[iOS](https://apps.apple.com/kw/app/try-macro/id1602597534) · [Android](https://play.google.com/store/apps/details?id=com.onesolution.macroapp)
+
+**Challenge Center**
+[iOS](https://apps.apple.com/kw/app/challenge-center/id1602439876) · [Android](https://play.google.com/store/apps/details?id=com.onesolution.challenge)
+
+**One Edu**
+[iOS](https://apps.apple.com/kw/app/one-edu/id1614161401) · [Android](https://play.google.com/store/apps/details?id=com.onesolutionc.one_edu)
+
+**Yabila Chalet**
+[iOS](https://apps.apple.com/eg/app/yabilachalet/id1596577791) · [Android](https://play.google.com/store/apps/details?id=com.onesolutionc.yabilachalet)
+
+**Let’s Diet**
+[iOS](https://apps.apple.com/eg/app/lets-diet/id1598732448) · [Android](https://play.google.com/store/apps/details?id=com.onesolutionc.lets_diet)
+
+**Light Options**
+[iOS](https://apps.apple.com/kw/app/light-options/id1614157720) · [Android](https://play.google.com/store/apps/details?id=com.onesolution.light_option)
+
+**Ministry of Electricity & Water Kuwait**
+[Android](https://play.google.com/store/apps/details?id=com.onesolutionc.ministry_of_electricity_and_water_kuwait)
+
+- Delivered 9+ production apps across health, e-commerce, education, booking, and government sectors, including Macro, Challenge Center, Light Options, Let’s Diet, One Edu, Yabila Chalet, Al-Sibiya Station, and Makkah Region Development Authority platforms.
+- Built features end-to-end: REST API integration, Firebase, Arabic/English localization, maps, push notifications and custom UI. Recognized as Employee of the Month (January 2022).
+
+## Open source
+
+- [noon_payments](https://pub.dev/packages/noon_payments): Published and maintain a Flutter plugin for Noon Payments integration, wrapping the native Android and iOS SDKs, including Swift Package Manager support; managed the full pub.dev publishing lifecycle.
+
+## Technical skills
+
+- Mobile Development: Flutter, Dart, Android, Kotlin, Java, Jetpack Compose, iOS (Swift), Platform Channels
+- Architecture & State Management: Clean Architecture, MVC, MVVM, BLoC, Provider, Riverpod, GetX, GoRouter, GetIt, SOLID
+- Backend & Cloud: Firebase, Firestore, Cloud Functions, REST APIs, Authentication, FCM, Odoo RPC, Dio, Hive
+- Engineering Practices: Git, CI/CD (GitHub Actions, Fastlane, Shorebird), Testing (Unit, Widget, Integration), Code Review, Performance Optimization
+- Additional Skills: Localization, Maps, Payments, Sensors, HealthKit / Health Connect, NFC/QR, WebView, Custom UI Components
+
+## Education
+
+- Bachelor’s Degree, Computer Science, Faculty of Computer and Information Science (FCIS), Mansoura University, 2016 – 2020
+- Android Mobile Development, Information Technology Institute (ITI), Ministry of Communications and Information Technology, Oct 2020 – Feb 2021
+
+## Certifications
+
+- Flutter Mobile Development, Information Technology Institute (ITI)
+- Clean Architecture & Testing Masterclass, Udemy
+- Advanced Flutter State Management (BLoC), Udemy
+- Android Development, New Horizons
+
+## Languages
+
+- Arabic (Native)
+- English (Professional)
