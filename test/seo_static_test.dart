@@ -101,7 +101,7 @@ void main() {
     final page = renderLinksPage(File(indexPath).readAsStringSync());
 
     test('has its own title and canonical URL', () {
-      expect(page, contains('<title>Ahmed Alaa | Links</title>'));
+      expect(page, contains('<title>Links | Ahmed Alaa</title>'));
       expect(
         page,
         contains(

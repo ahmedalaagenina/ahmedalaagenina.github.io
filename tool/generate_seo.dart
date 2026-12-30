@@ -55,7 +55,8 @@ String renderIndex(String template) {
 /// It has to be a real file, otherwise GitHub Pages answers 404 for /links
 /// and search engines drop the page.
 String renderLinksPage(String index) {
-  final title = '${_id.displayName} | ${Portfolio.copy.links.pageTitle}';
+  // Same title the app sets for this route (links_page.dart).
+  final title = '${Portfolio.copy.links.pageTitle} | ${_id.displayName}';
   final description =
       'Contact links for ${_id.displayName}, ${_id.fullTitle}: LinkedIn, '
       'GitHub, WhatsApp, email and CV.';
