@@ -24,6 +24,9 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      - name: Regenerate crawler-readable content (HTML copy, JSON-LD, llms.txt)
+        run: dart run tool/generate_seo.dart
+
       - name: Analyze
         run: flutter analyze
 

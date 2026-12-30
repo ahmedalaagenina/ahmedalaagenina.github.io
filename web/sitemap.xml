@@ -2,10 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ahmedalaagenina.github.io/</loc>
-    <priority>1.0</priority>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ahmedalaagenina.github.io/links</loc>
-    <priority>0.8</priority>
+    <loc>https://ahmedalaagenina.github.io/links/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedalaagenina.github.io/assets/Ahmed-Alaa-Senior-Mobile-Engineer-CV.pdf</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
